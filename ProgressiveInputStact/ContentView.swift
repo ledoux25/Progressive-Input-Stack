@@ -97,7 +97,7 @@ struct ContentView: View {
             HStack {
                 if inputCount > 1 {
                     Button {
-                        withAnimation(.easeOut(duration: 0.4)) {
+                        withAnimation(.bouncy(duration: 0.4, extraBounce: 0.25)) {
                             inputCount -= 1
                             textController2 = ""
                         }
@@ -115,7 +115,7 @@ struct ContentView: View {
                 Spacer()
 
                 Button {
-                    withAnimation(.bouncy(duration: 0.45)) {
+                    withAnimation(.bouncy(duration: 0.45,extraBounce: 0.25)) {
                         if !isMaxInput {
                             inputCount += 1
                         }
